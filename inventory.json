@@ -1,10 +1,57 @@
 {
   "dealership": "Victoria Hyundai",
-  "generated_at": "2026-12-10T17:52:28",
-  "vehicle_count": 505,
+  "generated_at": "2026-12-10T20:54:00",
+  "vehicle_count": 564,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "GMC Sonoma 2002 for salein British Columbia",
+      "vin": "1GTCS145X28128690",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/4c1a0949a5fa.html",
+      "condition": "used",
+      "price": 7904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota RAV4 2003 for salein British Columbia",
+      "vin": "JTEHH20V636088357",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5da5ac1a0b10.html",
+      "condition": "used",
+      "price": 6904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Super Duty F-350 SRW 2004 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/50254febfe99.html",
+      "condition": "used",
+      "price": 7409.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "MINI Cooper Hardtop 2006 for salein British Columbia",
+      "vin": "WMWRE33506TJ39034",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/836bd89d059d.html",
+      "condition": "used",
+      "price": 8908.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Impala 2007 for salein British Columbia",
+      "vin": "2G1WB58N679380746",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/60195d1ba2f0.html",
+      "condition": "used",
+      "price": 7109.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Liberty 2007 for salein British Columbia",
+      "vin": "1J4GL48K27W660190",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e712e2449f16.html",
+      "condition": "used",
+      "price": 8309.0,
+      "price_currency": "CAD"
+    },
     {
       "name": "Kia Rondo 2007 for salein British Columbia",
       "vin": "KNAFG525177099308",
@@ -14,11 +61,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen New Beetle 2010 for salein British Columbia",
-      "vin": "3VWRW2AL3AM002136",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/478b1ea31208.html",
+      "name": "Ford Ranger 2008 for salein British Columbia",
+      "vin": "1FTZR45E78PB05372",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/ef5bc739da93.html",
       "condition": "used",
-      "price": 11907.0,
+      "price": 7904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge RAM 1500 2010 for salein British Columbia",
+      "vin": "1D7RV1CT2AS159750",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/6b9b01d50b3f.html",
+      "condition": "used",
+      "price": 10909.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda Civic 2010 for salein British Columbia",
+      "vin": "2HGFA1E21AH006699",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/7978de0bfd89.html",
+      "condition": "used",
+      "price": 6909.0,
       "price_currency": "CAD"
     },
     {
@@ -30,43 +93,227 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Tiguan 2014 for salein British Columbia",
-      "vin": "WVGJV3AXXEW568792",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a0787fb857c9.html",
+      "name": "Chevrolet Cruze 2011 for salein British Columbia",
+      "vin": "1G1PG5S97B7178705",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/4aeb36a0001b.html",
       "condition": "used",
-      "price": 8407.0,
+      "price": 7709.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Escape 2015 for salein British Columbia",
-      "vin": "1FMCU0GX1FUB85547",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/27dce165db38.html",
+      "name": "GMC Sierra 1500 2011 for salein British Columbia",
+      "vin": "3GTP2VE33BG355140",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/bc7f93d4bd97.html",
       "condition": "used",
-      "price": 13904.0,
+      "price": 9709.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Honda Civic 2015 for salein British Columbia",
-      "vin": "2HGFB2F47FH021315",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/088a5f282483.html",
+      "name": "Kia Soul 2011 for salein British Columbia",
+      "vin": "KNDJT2A27B7326556",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e06a08c6e0fc.html",
       "condition": "used",
-      "price": 13627.0,
+      "price": 6908.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Sonata 2015 for salein British Columbia",
-      "vin": "5NPE24AFXFH222941",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/17c72b38314e.html",
+      "name": "Nissan Rogue 2011 for salein British Columbia",
+      "vin": "JN8AS5MV0BW289631",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/fc90d2a40fa1.html",
+      "condition": "used",
+      "price": 6909.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Mustang 2012 for salein British Columbia",
+      "vin": "1ZVBP8AM9C5217295",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/8a6e6b23932e.html",
+      "condition": "used",
+      "price": 20904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sorento 2012 for salein British Columbia",
+      "vin": "5XYKUDA26CG261507",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/c550d949e7f3.html",
+      "condition": "used",
+      "price": 7109.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2013 for salein British Columbia",
+      "vin": "1C4BJWEG6DL618197",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/611b2014240c.html",
+      "condition": "used",
+      "price": 21904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford F-150 2014 for salein British Columbia",
+      "vin": "1FTFW1ET8EFB22465",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/736270d6c903.html",
+      "condition": "used",
+      "price": 8109.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Sonata 2014 for salein British Columbia",
+      "vin": "5NPEB4AC9EH821933",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/ce672813b7cc.html",
+      "condition": "used",
+      "price": 7109.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2014 for salein British Columbia",
+      "vin": "1C4BJWCG0EL225459",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/28cbd3cca888.html",
+      "condition": "used",
+      "price": 23904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Matrix 2014 for salein British Columbia",
+      "vin": "2T1KU4EE4EC135410",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/8472d4fa59f3.html",
+      "condition": "used",
+      "price": 14904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen EOS 2014 for salein British Columbia",
+      "vin": "WVWHD8AH8EV001126",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a9e70e11fb76.html",
+      "condition": "used",
+      "price": 12904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Jetta 2014 for salein British Columbia",
+      "vin": "3VW637AJ5EM282977",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/d8a3aa442e4c.html",
+      "condition": "used",
+      "price": 7408.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Buick Encore 2015 for salein British Columbia",
+      "vin": "KL4CJGSB3FB044471",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/289f4f1d2789.html",
+      "condition": "used",
+      "price": 14827.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Sierra 3500 2015 for salein British Columbia",
+      "vin": "1GT424E89FF629974",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e3b198bb6be1.html",
+      "condition": "used",
+      "price": 65904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Elantra GT 2015 for salein British Columbia",
+      "vin": "KMHD35LH0FU250195",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/7c2c30d08ae5.html",
       "condition": "used",
       "price": 11904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Santa Fe XL 2016 for salein British Columbia",
-      "vin": "KM8SM4HF3GU137039",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/500a73298aa0.html",
+      "name": "Jeep Grand Cherokee 2015 for salein British Columbia",
+      "vin": "1C4RJFAG1FC744216",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/14a1b705e956.html",
       "condition": "used",
-      "price": 6907.0,
+      "price": 12904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sedona 2015 for salein British Columbia",
+      "vin": "KNDMC5C19F6042831",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/6612992756da.html",
+      "condition": "used",
+      "price": 7109.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sorento 2015 for salein British Columbia",
+      "vin": "5XYKWDA73FG578753",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/c49a7672b18d.html",
+      "condition": "used",
+      "price": 8109.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Sentra 2015 for salein British Columbia",
+      "vin": "3N1AB7AP1FL692951",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/f2caf100cbbe.html",
+      "condition": "used",
+      "price": 6609.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Highlander 2015 for salein British Columbia",
+      "vin": "5TDDKRFH4FS100105",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/ef520e9678be.html",
+      "condition": "used",
+      "price": 27904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Golf GTI 2015 for salein British Columbia",
+      "vin": "3VW447AU5FM095514",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/2ac528717d24.html",
+      "condition": "used",
+      "price": 17809.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "BMW 3 Series 2016 for salein British Columbia",
+      "vin": "WBA8B7C51GK487282",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/14e24677b131.html",
+      "condition": "used",
+      "price": 33908.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Silverado 1500 2016 for salein British Columbia",
+      "vin": "1GCNCNEH6GZ303895",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e0848cf0e657.html",
+      "condition": "used",
+      "price": 13907.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Traverse 2016 for salein British Columbia",
+      "vin": "1GNKVGKD1GJ332768",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/7c391c33b5d7.html",
+      "condition": "used",
+      "price": 7309.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Grand Caravan 2016 for salein British Columbia",
+      "vin": "2C4RDGDG5GR362305",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/794b8bfb8d0b.html",
+      "condition": "used",
+      "price": 8904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Canyon 2016 for salein British Columbia",
+      "vin": "1GTG6DE37G1348227",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/14d61572907a.html",
+      "condition": "used",
+      "price": 25904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Sonata 2016 for salein British Columbia",
+      "vin": "5NPE34AB6GH426602",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/6056eb1bc068.html",
+      "condition": "used",
+      "price": 15904.0,
       "price_currency": "CAD"
     },
     {
@@ -86,27 +333,43 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Nissan Versa Note 2016 for salein British Columbia",
-      "vin": "3N1CE2CP4GL363890",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/78a32c0cc47e.html",
+      "name": "BMW X3 2017 for salein British Columbia",
+      "vin": "5UXWX7C36H0U44580",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a02c25134944.html",
       "condition": "used",
-      "price": 10904.0,
+      "price": 19904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "RAM 1500 2016 for salein British Columbia",
-      "vin": "1C6RR7LT6GS157081",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/862c9390cd04.html",
+      "name": "Dodge Grand Caravan 2017 for salein British Columbia",
+      "vin": "2C4RDGBG7HR625950",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/1d9681e9f7c5.html",
       "condition": "used",
-      "price": 25904.0,
+      "price": 14404.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Honda Pilot 2017 for salein British Columbia",
-      "vin": "5FNYF6H89HB506759",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/aaa9b68f6a68.html",
+      "name": "Dodge Journey 2017 for salein British Columbia",
+      "vin": "3C4PDDGG3HT585426",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/f809bfeff7f6.html",
       "condition": "used",
-      "price": 22904.0,
+      "price": 12904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge RAM 1500 2017 for salein British Columbia",
+      "vin": "3C6RR7KT8HG543978",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/2681c1ef4ed7.html",
+      "condition": "used",
+      "price": 23904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda CR-V 2017 for salein British Columbia",
+      "vin": "2HKRW2H53HH103591",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/19be1413997a.html",
+      "condition": "used",
+      "price": 24904.0,
       "price_currency": "CAD"
     },
     {
@@ -118,11 +381,91 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Elantra 2017 for salein British Columbia",
+      "vin": "KMHD84LF4HU427246",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e79a2ac50fd6.html",
+      "condition": "used",
+      "price": 7709.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Compass 2017 for salein British Columbia",
+      "vin": "1C4NJDAB3HD129283",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a2ca09af5513.html",
+      "condition": "used",
+      "price": 13904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Grand Cherokee 2017 for salein British Columbia",
+      "vin": "1C4RJFAG2HC814762",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a0387c8347e1.html",
+      "condition": "used",
+      "price": 18904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2017 for salein British Columbia",
+      "vin": "1C4AJWAGXHL659374",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/89ef13212ac2.html",
+      "condition": "used",
+      "price": 20904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Soul 2017 for salein British Columbia",
+      "vin": "KNDJN2A28H7485203",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/9962a3462c6f.html",
+      "condition": "used",
+      "price": 11704.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Soul EV 2017 for salein British Columbia",
+      "vin": "KNDJP3AE2H7020619",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/70ccf259b004.html",
+      "condition": "used",
+      "price": 10904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Lexus RX 350 2017 for salein British Columbia",
       "vin": "2T2BZMCA8HC120409",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5ddfefe3d1ac.html",
       "condition": "used",
       "price": 26904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Rogue 2017 for salein British Columbia",
+      "vin": "5N1AT2MT7HC792018",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/9e53a9202f67.html",
+      "condition": "used",
+      "price": 13904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Titan 2017 for salein British Columbia",
+      "vin": "1N6AA1E56HN518783",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/ee1f1cd92d70.html",
+      "condition": "used",
+      "price": 30907.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 2500 2017 for salein British Columbia",
+      "vin": "3C6UR5KL4HG647480",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/95bad950424d.html",
+      "condition": "used",
+      "price": 49904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Subaru Forester 2017 for salein British Columbia",
+      "vin": "JF2SJESC8HH409095",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/ddc3795d3852.html",
+      "condition": "used",
+      "price": 20904.0,
       "price_currency": "CAD"
     },
     {
@@ -134,35 +477,51 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Chevrolet Cruze 2018 for salein British Columbia",
-      "vin": "3G1BF6SM8JS627526",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e50aae97810e.html",
+      "name": "Toyota Tacoma 2017 for salein British Columbia",
+      "vin": "5TFDZ5BN6HX014484",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/2e0b550b2fbe.html",
+      "condition": "used",
+      "price": 36904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Audi Q7 2018 for salein British Columbia",
+      "vin": "WA1VAAF73JD031602",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5838ce5741ad.html",
+      "condition": "used",
+      "price": 24904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Durango 2018 for salein British Columbia",
+      "vin": "1C4RDJDG3JC451870",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5e4ca50f4ed8.html",
       "condition": "used",
       "price": 16904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Honda CR-V 2018 for salein British Columbia",
-      "vin": "2HKRW2H97JH103442",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/25c6140ab4c7.html",
-      "condition": "used",
-      "price": 22904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Honda Civic Hatchback 2018 for salein British Columbia",
+      "name": "Honda Civic 2018 for salein British Columbia",
       "vin": "SHHFK7H91JU304780",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/57549d72593b.html",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/605a627ace1d.html",
       "condition": "used",
-      "price": 21904.0,
+      "price": 21754.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Elantra 2018 for salein British Columbia",
-      "vin": "KMHD84LF7JU551145",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/7a04ae21567d.html",
+      "name": "Hyundai Accent 2018 for salein British Columbia",
+      "vin": "3KPC25A36JE014863",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/950990b72fee.html",
       "condition": "used",
-      "price": 13908.0,
+      "price": 12904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Elantra GT 2018 for salein British Columbia",
+      "vin": "KMHH55LC0JU021539",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/252f7e263eab.html",
+      "condition": "used",
+      "price": 17904.0,
       "price_currency": "CAD"
     },
     {
@@ -174,6 +533,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Kona 2018 for salein British Columbia",
+      "vin": "KM8K1CAA6JU109423",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/de98d103580b.html",
+      "condition": "used",
+      "price": 15904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Cherokee 2018 for salein British Columbia",
       "vin": "1C4PJMDX1JD543698",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/23496499f0ee.html",
@@ -182,11 +549,59 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus NX 2018 for salein British Columbia",
-      "vin": "JTJBARBZXJ2169869",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/2353f7148976.html",
+      "name": "Jeep Wrangler 2018 for salein British Columbia",
+      "vin": "1C4HJXDG0JW153685",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/acae4087b7d4.html",
       "condition": "used",
-      "price": 31651.0,
+      "price": 28904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sedona 2018 for salein British Columbia",
+      "vin": "KNDMC5C19J6358190",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/2e2ecf169368.html",
+      "condition": "used",
+      "price": 20904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sorento 2018 for salein British Columbia",
+      "vin": "5XYPGDA52JG379820",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/2faaa3a6f4cb.html",
+      "condition": "used",
+      "price": 12904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Soul 2018 for salein British Columbia",
+      "vin": "KNDJX3AA3J7535163",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/b62c8da6bcf1.html",
+      "condition": "used",
+      "price": 15904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-5 2018 for salein British Columbia",
+      "vin": "JM3KFBCM1J0448404",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/745f055c9432.html",
+      "condition": "used",
+      "price": 23907.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-9 2018 for salein British Columbia",
+      "vin": "JM3TCBDY0J0221400",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/8d08e8c339be.html",
+      "condition": "used",
+      "price": 21904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mitsubishi Outlander PHEV 2018 for salein British Columbia",
+      "vin": "JA4J24A58JZ617153",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/ef47b6ad489e.html",
+      "condition": "used",
+      "price": 17904.0,
       "price_currency": "CAD"
     },
     {
@@ -214,27 +629,43 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Mustang 2019 for salein British Columbia",
-      "vin": "1FA6P8TH1K5110993",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/f4cbb2c478ba.html",
+      "name": "Chevrolet Spark 2019 for salein British Columbia",
+      "vin": "KL8CD6SA4KC708093",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e200f00c7e8a.html",
       "condition": "used",
-      "price": 20904.0,
+      "price": 13327.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Genesis G70 2019 for salein British Columbia",
-      "vin": "KMTG74LE8KU011172",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a9043b6a465d.html",
+      "name": "Ford Expedition 2019 for salein British Columbia",
+      "vin": "1FMJK2AT1KEA46621",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/2e66603f48f2.html",
       "condition": "used",
-      "price": 22904.0,
+      "price": 43904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Honda Civic Sedan 2019 for salein British Columbia",
-      "vin": "2HGFC2F58KH022358",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/c5415c02669e.html",
+      "name": "Ford Super Duty F-250 SRW 2019 for salein British Columbia",
+      "vin": "1FT7X2B69KEC01389",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/f30ac54d22ee.html",
       "condition": "used",
-      "price": 20727.0,
+      "price": 19904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Elantra GT 2019 for salein British Columbia",
+      "vin": "KMHH35LEXKU116635",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/f94f1cea5846.html",
+      "condition": "used",
+      "price": 11904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai IONIQ Electric Plus 2019 for salein British Columbia",
+      "vin": "KMHC65LD4KU107146",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a605b1182512.html",
+      "condition": "used",
+      "price": 16904.0,
       "price_currency": "CAD"
     },
     {
@@ -246,19 +677,35 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Infiniti QX50 2019 for salein British Columbia",
-      "vin": "3PCAJ5M39KF127577",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/9dae3099a64a.html",
+      "name": "Hyundai Santa Fe XL 2019 for salein British Columbia",
+      "vin": "KM8SNDHF8KU301729",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5a232cd61740.html",
       "condition": "used",
       "price": 17904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Infiniti QX60 2019 for salein British Columbia",
-      "vin": "5N1DL0MM9KC523441",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e6cbdb2f5f46.html",
+      "name": "Hyundai Sonata 2019 for salein British Columbia",
+      "vin": "5NPE34AF8KH785543",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/d805027c052a.html",
       "condition": "used",
-      "price": 21709.0,
+      "price": 15904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Veloster 2019 for salein British Columbia",
+      "vin": "KMHTG6AF7KU012281",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/2b00364726dd.html",
+      "condition": "used",
+      "price": 14404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Compass 2019 for salein British Columbia",
+      "vin": "3C4NJDDBXKT806133",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/1fbf515cce3f.html",
+      "condition": "used",
+      "price": 14404.0,
       "price_currency": "CAD"
     },
     {
@@ -278,14 +725,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Nissan Kicks 2019 for salein British Columbia",
-      "vin": "3N1CP5CU4KL501812",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e0db1b24b319.html",
-      "condition": "used",
-      "price": 14827.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "RAM 3500 2019 for salein British Columbia",
       "vin": "3C63R3FL9KG571188",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/61d8cd61db93.html",
@@ -302,11 +741,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Acura RDX 2020 for salein British Columbia",
-      "vin": "5J8TC2H95LL803264",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/593ffc09e722.html",
+      "name": "Toyota Tacoma 2019 for salein British Columbia",
+      "vin": "5TFCZ5AN8KX174970",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a0619317ad76.html",
       "condition": "used",
-      "price": 39709.0,
+      "price": 47904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Golf 2019 for salein British Columbia",
+      "vin": "3VWG57AU0KM022670",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/09339925398f.html",
+      "condition": "used",
+      "price": 8409.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Colorado 2020 for salein British Columbia",
+      "vin": "1GCGTEEN7L1194421",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/38d62d9f3a70.html",
+      "condition": "used",
+      "price": 39904.0,
       "price_currency": "CAD"
     },
     {
@@ -318,11 +773,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Elantra GT 2020 for salein British Columbia",
-      "vin": "KMHH55LC3LU135487",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a636b6fef774.html",
+      "name": "Ford Explorer 2020 for salein British Columbia",
+      "vin": "1FMSK8DH2LGC65947",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/746388ac0c56.html",
       "condition": "used",
-      "price": 15904.0,
+      "price": 24204.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Mustang 2020 for salein British Columbia",
+      "vin": "1FA6P8TH3L5140238",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/808bed41468c.html",
+      "condition": "used",
+      "price": 28904.0,
       "price_currency": "CAD"
     },
     {
@@ -350,6 +813,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Cherokee 2020 for salein British Columbia",
+      "vin": "1C4PJMBX3LD531462",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/8a57e7ffed39.html",
+      "condition": "used",
+      "price": 20809.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Grand Cherokee 2020 for salein British Columbia",
+      "vin": "1C4RJFAG3LC189992",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/39684be2ca62.html",
+      "condition": "used",
+      "price": 24904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Wrangler 2020 for salein British Columbia",
       "vin": "1C4HJXEG7LW191951",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/4b654f6bcdf4.html",
@@ -363,22 +842,6 @@
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/13b612c824df.html",
       "condition": "used",
       "price": 19404.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda CX-9 2020 for salein British Columbia",
-      "vin": "JM3TCBCY7L0420741",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/536f71d2d807.html",
-      "condition": "used",
-      "price": 27904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mitsubishi Eclipse Cross 2020 for salein British Columbia",
-      "vin": "JA4AT4AA4LZ611847",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/84adeaace3e0.html",
-      "condition": "used",
-      "price": 20408.0,
       "price_currency": "CAD"
     },
     {
@@ -406,11 +869,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota Tacoma 2020 for salein British Columbia",
-      "vin": "5TFDZ5BN5LX055522",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/4b35552c8485.html",
+      "name": "Toyota Sienna 2020 for salein British Columbia",
+      "vin": "5TDEZ3DC9LS248167",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/752a25ea910b.html",
       "condition": "used",
-      "price": 48904.0,
+      "price": 41904.0,
       "price_currency": "CAD"
     },
     {
@@ -422,19 +885,51 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Elantra Hybrid 2021 for salein British Columbia",
-      "vin": "KMHLM4AJ8MU004663",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/624d021dd409.html",
+      "name": "Audi SQ8 2021 for salein British Columbia",
+      "vin": "WA1AWAF16MD022084",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/f95da4dbb837.html",
       "condition": "used",
-      "price": 23927.0,
+      "price": 65904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai IONIQ Plug-In Hybrid 2021 for salein British Columbia",
-      "vin": "KMHC65LD8MU261328",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/17fa6b8bb187.html",
+      "name": "Chevrolet Silverado 1500 2021 for salein British Columbia",
+      "vin": "1GCUYEED0MZ401228",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/20cb9904a9a0.html",
       "condition": "used",
-      "price": 19904.0,
+      "price": 35904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge RAM 1500 2021 for salein British Columbia",
+      "vin": "3C6RR7KT3MG709320",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/416f9c224119.html",
+      "condition": "used",
+      "price": 37904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Bronco Sport 2021 for salein British Columbia",
+      "vin": "3FMCR9A61MRB39016",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/1cc051bf484a.html",
+      "condition": "used",
+      "price": 18327.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Genesis G70 2021 for salein British Columbia",
+      "vin": "KMTG64LAXMU067522",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/db8b1787009c.html",
+      "condition": "used",
+      "price": 30904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Kona Electric 2021 for salein British Columbia",
+      "vin": "KM8K23AG0MU133397",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5e8ec2ee51ef.html",
+      "condition": "used",
+      "price": 22904.0,
       "price_currency": "CAD"
     },
     {
@@ -454,6 +949,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Sonata Hybrid 2021 for salein British Columbia",
+      "vin": "KMHL34JJXMA026734",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/ba7084a2f1e0.html",
+      "condition": "used",
+      "price": 28904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Hyundai Venue 2021 for salein British Columbia",
       "vin": "KMHRC8A35MU090150",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/9942c117a830.html",
@@ -462,11 +965,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Jeep Gladiator 2021 for salein British Columbia",
-      "vin": "1C6JJTEG5ML598400",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/1771f136dd49.html",
+      "name": "Jeep Compass 2021 for salein British Columbia",
+      "vin": "3C4NJDBB0MT598205",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/184d291cfd6b.html",
       "condition": "used",
-      "price": 39904.0,
+      "price": 26604.0,
       "price_currency": "CAD"
     },
     {
@@ -478,11 +981,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Kia Forte5 2021 for salein British Columbia",
-      "vin": "KNAF55ACXM5097120",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e9334c7c30d6.html",
+      "name": "Kia Forte 2021 for salein British Columbia",
+      "vin": "3KPF54ADXME344596",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/86b08c1c64d0.html",
       "condition": "used",
-      "price": 17904.0,
+      "price": 16904.0,
       "price_currency": "CAD"
     },
     {
@@ -510,19 +1013,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Nissan Sentra 2021 for salein British Columbia",
+      "vin": "3N1AB8BV2MY316035",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/9e7b321d90f4.html",
+      "condition": "used",
+      "price": 19904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 1500 2021 for salein British Columbia",
+      "vin": "1C6SRFVT1MN585515",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/9feaa61128b6.html",
+      "condition": "used",
+      "price": 38904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "RAM 1500 Classic 2021 for salein British Columbia",
       "vin": "3C6RR7KTXMG548478",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/7fddcdf68145.html",
       "condition": "used",
       "price": 28904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Tesla Model Y 2021 for salein British Columbia",
-      "vin": "5YJYGDEE8MF229916",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/22b2d4f7ebb4.html",
-      "condition": "used",
-      "price": 39904.0,
       "price_currency": "CAD"
     },
     {
@@ -542,19 +1053,51 @@
       "price_currency": "CAD"
     },
     {
-      "name": "BMW iX 2022 for salein British Columbia",
-      "vin": "WB523CF05NCJ71563",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a4fa1f0dc3f9.html",
+      "name": "Toyota Tundra 2021 for salein British Columbia",
+      "vin": "5TFUY5F12MX023378",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/595509c275ff.html",
       "condition": "used",
-      "price": 49404.0,
+      "price": 42904.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Honda CR-V 2022 for salein British Columbia",
-      "vin": "2HKRW2H99NH219120",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/48fb4427054e.html",
+      "name": "Chevrolet Equinox 2022 for salein British Columbia",
+      "vin": "2GNAXSEV3N6105993",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/4739c44269f7.html",
       "condition": "used",
-      "price": 36904.0,
+      "price": 20809.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Silverado 1500 2022 for salein British Columbia",
+      "vin": "3GCPDCEK0NG688048",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/6f99edb1c63e.html",
+      "condition": "used",
+      "price": 37809.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Charger 2022 for salein British Columbia",
+      "vin": "2C3CDXCT8NH259665",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/81d57128f1f4.html",
+      "condition": "used",
+      "price": 39809.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Bronco Sport 2022 for salein British Columbia",
+      "vin": "3FMCR9C6XNRD86047",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/b24c7a024420.html",
+      "condition": "used",
+      "price": 24904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford F-150 2022 for salein British Columbia",
+      "vin": "1FTFW1E89NKE09168",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5d6e991f1052.html",
+      "condition": "used",
+      "price": 48904.0,
       "price_currency": "CAD"
     },
     {
@@ -566,11 +1109,35 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Santa Cruz 2022 for salein British Columbia",
+      "vin": "5NTJCDAF7NH026340",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/8f3efbae5a19.html",
+      "condition": "used",
+      "price": 31904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Sonata 2022 for salein British Columbia",
+      "vin": "5NPEJ4J23NH135784",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/cc8b4aac4bd5.html",
+      "condition": "used",
+      "price": 23904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Hyundai Tucson Hybrid 2022 for salein British Columbia",
       "vin": "KM8JCCA10NU021477",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/29e2b386bfee.html",
       "condition": "used",
       "price": 31904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Tucson Plug-In Hybrid 2022 for salein British Columbia",
+      "vin": "KM8JDDA27NU038935",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/0bf527cf736d.html",
+      "condition": "used",
+      "price": 38904.0,
       "price_currency": "CAD"
     },
     {
@@ -598,6 +1165,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Grand Cherokee 2022 for salein British Columbia",
+      "vin": "1C4RJFAG9NC100574",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/2bfc4ce36346.html",
+      "condition": "used",
+      "price": 33904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Grand Cherokee 4xe 2022 for salein British Columbia",
+      "vin": "1C4RJYB65N8735084",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/4873d1fbfffe.html",
+      "condition": "used",
+      "price": 43904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Grand Cherokee L 2022 for salein British Columbia",
       "vin": "1C4RJKAG3N8573401",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/9342ca4a519a.html",
@@ -614,14 +1197,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Kia RIO 2022 for salein British Columbia",
-      "vin": "3KPA25AD9NE486092",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/662d0c3c47fd.html",
-      "condition": "used",
-      "price": 16904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mitsubishi Mirage 2022 for salein British Columbia",
       "vin": "ML32AUHJ4NH006017",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/2666a89d9f08.html",
@@ -630,11 +1205,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Nissan Pathfinder 2022 for salein British Columbia",
+      "vin": "5N1DR3DF9NC203641",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/0094a2101f4e.html",
+      "condition": "used",
+      "price": 33404.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Nissan Sentra 2022 for salein British Columbia",
       "vin": "3N1AB8DV9NY300588",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/95681dffb8ee.html",
       "condition": "used",
       "price": 23904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 2500 2022 for salein British Columbia",
+      "vin": "3C6UR5JLXNG178201",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/23f2e94d712f.html",
+      "condition": "used",
+      "price": 52904.0,
       "price_currency": "CAD"
     },
     {
@@ -686,6 +1277,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Genesis G80 2023 for salein British Columbia",
+      "vin": "KMTGB4SC0PU141839",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/74b14b73128e.html",
+      "condition": "used",
+      "price": 38709.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Genesis GV70 2023 for salein British Columbia",
       "vin": "KMUMCDTCXPU143138",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/1800c8fdbf94.html",
@@ -694,11 +1293,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Genesis GV80 2023 for salein British Columbia",
-      "vin": "KMUHCESC5PU144464",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/d10bab237028.html",
+      "name": "Honda Accord Sedan 2023 for salein British Columbia",
+      "vin": "1HGCY1F30PA800641",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/d8602a805447.html",
       "condition": "used",
-      "price": 54604.0,
+      "price": 26904.0,
       "price_currency": "CAD"
     },
     {
@@ -710,11 +1309,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Kona 2023 for salein British Columbia",
-      "vin": "KM8K2CAB5PU969957",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/95b49125a84f.html",
+      "name": "Hyundai IONIQ 6 2023 for salein British Columbia",
+      "vin": "KMHM34AA1PA048050",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/3ed3cd3cf94a.html",
       "condition": "used",
-      "price": 23404.0,
+      "price": 34904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Kona Electric 2023 for salein British Columbia",
+      "vin": "KM8K23AG4PU189976",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/04f9b3fba7d0.html",
+      "condition": "used",
+      "price": 29904.0,
       "price_currency": "CAD"
     },
     {
@@ -782,6 +1389,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Grand Cherokee 2023 for salein British Columbia",
+      "vin": "1C4RJHBG0PC527042",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/af659cff05c7.html",
+      "condition": "used",
+      "price": 28904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Grand Wagoneer 2023 for salein British Columbia",
       "vin": "1C4SJVGPXPS552643",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/c49ebe7ea68b.html",
@@ -790,11 +1405,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Jeep Wrangler 4 Door 2023 for salein British Columbia",
-      "vin": "1C4HJXEN3PW626615",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/276186eb5530.html",
+      "name": "Kia EV6 2023 for salein British Columbia",
+      "vin": "KNDC4DLC7P5142731",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/048d89444ac9.html",
       "condition": "used",
-      "price": 39904.0,
+      "price": 39809.0,
       "price_currency": "CAD"
     },
     {
@@ -830,6 +1445,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Kia Soul 2023 for salein British Columbia",
+      "vin": "KNDJ33AU5P7847015",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/93106f9ec483.html",
+      "condition": "used",
+      "price": 21754.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Kia Sportage 2023 for salein British Columbia",
       "vin": "KNDPUCAF0P7049594",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/b88b25b0bf4f.html",
@@ -854,6 +1477,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Lexus RX 350 2023 for salein British Columbia",
+      "vin": "2T2BAMCA5PC028082",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/2dfc205c4dfe.html",
+      "condition": "used",
+      "price": 55904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-5 2023 for salein British Columbia",
+      "vin": "JM3KFBCM1P0113846",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/916ff236973f.html",
+      "condition": "used",
+      "price": 30754.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mazda CX-50 2023 for salein British Columbia",
       "vin": "7MMVABDY0PN148077",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/16038748d2e6.html",
@@ -862,11 +1501,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Mazda CX-9 2023 for salein British Columbia",
+      "vin": "JM3TCBCY6P0653564",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/c6706f5be1fa.html",
+      "condition": "used",
+      "price": 28904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mitsubishi Outlander 2023 for salein British Columbia",
       "vin": "JA4J4VA81PZ605557",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5e9db38acf3c.html",
       "condition": "used",
       "price": 30904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mitsubishi Outlander PHEV 2023 for salein British Columbia",
+      "vin": "JA4T5UA99PZ607503",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/4cc1989459db.html",
+      "condition": "used",
+      "price": 39904.0,
       "price_currency": "CAD"
     },
     {
@@ -883,6 +1538,14 @@
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/b89866d1437b.html",
       "condition": "used",
       "price": 18404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Versa 2023 for salein British Columbia",
+      "vin": "3N1CN8FV6PL866947",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/ffa5582a85a7.html",
+      "condition": "used",
+      "price": 20727.0,
       "price_currency": "CAD"
     },
     {
@@ -918,27 +1581,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Taos 2023 for salein British Columbia",
-      "vin": "3VV2X7B23PM321535",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/ad98950ea840.html",
+      "name": "Toyota Highlander 2023 for salein British Columbia",
+      "vin": "5TDKDRBH3PS526201",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/75d6e0fc9f50.html",
       "condition": "used",
-      "price": 29727.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Volkswagen Tiguan 2023 for salein British Columbia",
-      "vin": "3VV8B7AX7PM040344",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/4c11f1e6b4c6.html",
-      "condition": "used",
-      "price": 28904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Acura RDX 2024 for salein British Columbia",
-      "vin": "5J8TC2H85RL800977",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/ef7154ba86d0.html",
-      "condition": "used",
-      "price": 51904.0,
+      "price": 46904.0,
       "price_currency": "CAD"
     },
     {
@@ -966,11 +1613,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Super Duty F-350 SRW 2024 for salein British Columbia",
-      "vin": "1FT8W3BM0REC24162",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/6d5d9c6a7a46.html",
+      "name": "Ford Mustang Mach-E 2024 for salein British Columbia",
+      "vin": "3FMTK1S57RMA25683",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/da5b90768b12.html",
       "condition": "used",
-      "price": 97904.0,
+      "price": 39827.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Sierra 1500 2024 for salein British Columbia",
+      "vin": "1GTUUDE85RZ371059",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5211e512fa01.html",
+      "condition": "used",
+      "price": 55908.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Sierra 3500 2024 for salein British Columbia",
+      "vin": "1GT49VEY7RF126532",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/cd9b51112159.html",
+      "condition": "used",
+      "price": 86904.0,
       "price_currency": "CAD"
     },
     {
@@ -982,11 +1645,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Genesis GV70 2024 for salein British Columbia",
-      "vin": "KMUMAET1XRU007363",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/446dff3ac773.html",
+      "name": "Honda CR-V 2024 for salein British Columbia",
+      "vin": "2HKRS4H55RH102922",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/de6204b87178.html",
       "condition": "used",
-      "price": 59404.0,
+      "price": 38904.0,
       "price_currency": "CAD"
     },
     {
@@ -1062,6 +1725,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Tucson Plug-In Hybrid 2024 for salein British Columbia",
+      "vin": "KM8JDDD28RU206812",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a5f4a56b0972.html",
+      "condition": "used",
+      "price": 42904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Hyundai Venue 2024 for salein British Columbia",
       "vin": "KMHRB8A35RU321994",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/f48001a7ca5a.html",
@@ -1070,11 +1741,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Gladiator 2024 for salein British Columbia",
+      "vin": "1C6HJTAGXRL124972",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/f6450c510408.html",
+      "condition": "used",
+      "price": 42754.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Grand Cherokee 2024 for salein British Columbia",
       "vin": "1C4RJHBG1RC205321",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/0a8f82868094.html",
       "condition": "used",
       "price": 36878.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2024 for salein British Columbia",
+      "vin": "1C4PJXAN6RW157959",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/b72e0eee673b.html",
+      "condition": "used",
+      "price": 35809.0,
       "price_currency": "CAD"
     },
     {
@@ -1099,6 +1786,22 @@
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/adebf48de8ac.html",
       "condition": "used",
       "price": 22506.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sorento 2024 for salein British Columbia",
+      "vin": "5XYRKDJF7RG292958",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/1dabde3086b1.html",
+      "condition": "used",
+      "price": 41904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Soul 2024 for salein British Columbia",
+      "vin": "KNDJ33AU2R7906945",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/1949206fe6ea.html",
+      "condition": "used",
+      "price": 24904.0,
       "price_currency": "CAD"
     },
     {
@@ -1134,6 +1837,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Mazda CX-90 MHEV 2024 for salein British Columbia",
+      "vin": "JM3KKDHD4R1112882",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/3f28669c6a0d.html",
+      "condition": "used",
+      "price": 40804.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mazda MX-5 2024 for salein British Columbia",
       "vin": "JM1NDAC7XR0602605",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e9b58bfdbfb4.html",
@@ -1163,14 +1874,6 @@
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/351a3a700b1b.html",
       "condition": "used",
       "price": 23797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Nissan Armada 2024 for salein British Columbia",
-      "vin": "JN8AY2BDXR9707113",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/247bdbd71e95.html",
-      "condition": "used",
-      "price": 39904.0,
       "price_currency": "CAD"
     },
     {
@@ -1214,11 +1917,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Toyota Corolla 2024 for salein British Columbia",
+      "vin": "JTDBDMHE6R3011973",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/dd6d7d265a9c.html",
+      "condition": "used",
+      "price": 31904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Toyota Corolla Hybrid 2024 for salein British Columbia",
       "vin": "JTDBCMFE0R3040522",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/8d215cefdac5.html",
       "condition": "used",
       "price": 26797.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Grand Highlander Hybrid 2024 for salein British Columbia",
+      "vin": "5TDACAB55RS000175",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/30d4d19242a8.html",
+      "condition": "used",
+      "price": 50468.0,
       "price_currency": "CAD"
     },
     {
@@ -1238,6 +1957,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Audi Q3 2025 for salein British Columbia",
+      "vin": "WA1AUCF38S1067285",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5888d22b128b.html",
+      "condition": "used",
+      "price": 34907.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Buick Encore GX 2025 for salein British Columbia",
       "vin": "KL4AMCSL9SB202533",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a28f11247cba.html",
@@ -1246,11 +1973,51 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Bronco Sport 2025 for salein British Columbia",
-      "vin": "3FMCR9BN5SRE29701",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/78257ca9f199.html",
+      "name": "Buick Envista 2025 for salein British Columbia",
+      "vin": "KL47LAE24SB209071",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/8c14eef2beb5.html",
       "condition": "used",
-      "price": 33908.0,
+      "price": 25904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Colorado 2025 for salein British Columbia",
+      "vin": "1GCPTDEK0S1241769",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a7844bd779aa.html",
+      "condition": "used",
+      "price": 53904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Silverado 1500 2025 for salein British Columbia",
+      "vin": "2GCUKDEDXS1125724",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/f8d74181a6d6.html",
+      "condition": "used",
+      "price": 44904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Trax 2025 for salein British Columbia",
+      "vin": "KL77LGE2XSC314228",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/b162348032ee.html",
+      "condition": "used",
+      "price": 24404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Escape 2025 for salein British Columbia",
+      "vin": "1FMCU9GN4SUA90851",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a4a21d8acb9c.html",
+      "condition": "used",
+      "price": 26254.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford F-150 2025 for salein British Columbia",
+      "vin": "1FTFW3L88SKD84967",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/4b62363a22de.html",
+      "condition": "used",
+      "price": 50904.0,
       "price_currency": "CAD"
     },
     {
@@ -1259,6 +2026,14 @@
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/dd577e928f8e.html",
       "condition": "used",
       "price": 52904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Mustang 2025 for salein British Columbia",
+      "vin": "1FA6P8TH5S5108499",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5c92fe1ee707.html",
+      "condition": "used",
+      "price": 39904.0,
       "price_currency": "CAD"
     },
     {
@@ -1278,11 +2053,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "GMC Sierra 1500 2025 for salein British Columbia",
+      "vin": "3GTUUGE81SG162571",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/d280a6d7f6e4.html",
+      "condition": "used",
+      "price": 70754.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "GMC Sierra 3500 HD 2025 for salein British Columbia",
       "vin": "1GT4UVEY4SF315577",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/67b78570c82b.html",
       "condition": "used",
       "price": 90904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Genesis GV70 2025 for salein British Columbia",
+      "vin": "KMUMADTB2SU187060",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/7b33501f8544.html",
+      "condition": "used",
+      "price": 46904.0,
       "price_currency": "CAD"
     },
     {
@@ -1294,11 +2085,43 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Honda CR-V Hybrid 2025 for salein British Columbia",
+      "vin": "2HKRS6H9XSH202857",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/c4ebe45b25fb.html",
+      "condition": "used",
+      "price": 42904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda Pilot 2025 for salein British Columbia",
+      "vin": "5FNYG1H98SB504243",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/cc9b36b197c1.html",
+      "condition": "used",
+      "price": 54797.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Elantra 2025 for salein British Columbia",
+      "vin": "KMHLM4DG8SU869629",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/22a7b06af300.html",
+      "condition": "used",
+      "price": 25904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Hyundai Elantra Hybrid 2025 for salein British Columbia",
       "vin": "KMHLN4DJ0SU127623",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/700f7234e39a.html",
       "condition": "used",
       "price": 28904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Kona 2025 for salein British Columbia",
+      "vin": "KM8HCCAB7SU311590",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/78a8a407e24e.html",
+      "condition": "used",
+      "price": 27904.0,
       "price_currency": "CAD"
     },
     {
@@ -1310,11 +2133,75 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Palisade 2025 for salein British Columbia",
+      "vin": "KM8R5DGE9SU849259",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/643993f4450d.html",
+      "condition": "used",
+      "price": 50797.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Santa Cruz 2025 for salein British Columbia",
+      "vin": "5NTJCDDF4SH142666",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/d3b65812c549.html",
+      "condition": "used",
+      "price": 37404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Santa Fe 2025 for salein British Columbia",
+      "vin": "5NMP3DGL5SH112728",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/40561cd728cc.html",
+      "condition": "used",
+      "price": 42704.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Hyundai Sonata 2025 for salein British Columbia",
       "vin": "KMHL44JA8SA498327",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/8bf93984a18f.html",
       "condition": "used",
       "price": 31904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Tucson 2025 for salein British Columbia",
+      "vin": "5NMJCCDE8SH470203",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/1f849545a3fb.html",
+      "condition": "used",
+      "price": 33904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Infiniti QX60 2025 for salein British Columbia",
+      "vin": "5N1AL1HU4SC330892",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/1850d3afd95a.html",
+      "condition": "used",
+      "price": 54709.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Gladiator 2025 for salein British Columbia",
+      "vin": "1C6RJTBG8SL517362",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/8e3b39638a3a.html",
+      "condition": "used",
+      "price": 58904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Grand Cherokee 2025 for salein British Columbia",
+      "vin": "1C4RJHAG1S8676914",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/023e7a009a2f.html",
+      "condition": "used",
+      "price": 45904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2025 for salein British Columbia",
+      "vin": "1C4PJXDG1SW564154",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/6e4c7138e52d.html",
+      "condition": "used",
+      "price": 50804.0,
       "price_currency": "CAD"
     },
     {
@@ -1331,6 +2218,46 @@
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e29624f57b7e.html",
       "condition": "used",
       "price": 36904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mitsubishi Eclipse Cross 2025 for salein British Columbia",
+      "vin": "JA4ATVAA0SZ613096",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/dd3b6a4d74d2.html",
+      "condition": "used",
+      "price": 29904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mitsubishi Outlander 2025 for salein British Columbia",
+      "vin": "JA4J4UA8XSZ626877",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/94f663111f3e.html",
+      "condition": "used",
+      "price": 29904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mitsubishi Outlander PHEV 2025 for salein British Columbia",
+      "vin": "JA4T5VA90SZ605170",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a2af2aaf5288.html",
+      "condition": "used",
+      "price": 43904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mitsubishi RVR 2025 for salein British Columbia",
+      "vin": "JA4AJUAU7SU605472",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/97d2d09c8985.html",
+      "condition": "used",
+      "price": 23904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Versa 2025 for salein British Columbia",
+      "vin": "3N1CN8EV4SL863720",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/707ad9ac65e3.html",
+      "condition": "used",
+      "price": 20904.0,
       "price_currency": "CAD"
     },
     {
@@ -1374,6 +2301,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Volkswagen Atlas 2025 for salein British Columbia",
+      "vin": "1V2FR2CA9SC542729",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/c42bb036a7af.html",
+      "condition": "used",
+      "price": 52907.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Volkswagen Jetta 2025 for salein British Columbia",
       "vin": "3VWCX7BU4SM094074",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/867402850c3a.html",
@@ -1382,11 +2317,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Chevrolet Blazer 2026 for salein British Columbia",
-      "vin": "3GNKBKRS0TS123479",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/b2dcf56ebb77.html",
+      "name": "Volkswagen Jetta GLI 2025 for salein British Columbia",
+      "vin": "3VW2T7BU4SM073409",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/38d8a64b8b3d.html",
       "condition": "used",
-      "price": 53797.0,
+      "price": 33809.0,
       "price_currency": "CAD"
     },
     {
@@ -1398,19 +2333,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Chrysler Grand Caravan 2026 for salein British Columbia",
+      "vin": "2C4RC1ZG5TR227246",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/11981c6e2ec9.html",
+      "condition": "used",
+      "price": 44904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Ford Bronco Sport 2026 for salein British Columbia",
       "vin": "3FMCR9CN4TRE15756",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/762abece33b5.html",
       "condition": "used",
       "price": 35908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Ford Maverick Hybrid 2026 for salein British Columbia",
-      "vin": "3FTTW8H3XTRA30250",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/7d4622c22a63.html",
-      "condition": "used",
-      "price": 42897.0,
       "price_currency": "CAD"
     },
     {
@@ -1422,6 +2357,62 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Honda HR-V 2026 for salein British Columbia",
+      "vin": "3CZRZ2H5XTM100269",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/4ae74395c879.html",
+      "condition": "used",
+      "price": 36904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai IONIQ 5 2026 for salein British Columbia",
+      "vin": "KM8KRDDC7TU400107",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/bd060e79715a.html",
+      "condition": "used",
+      "price": 64904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Palisade 2026 for salein British Columbia",
+      "vin": "KM8RGES20TU076549",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/f689a22470c3.html",
+      "condition": "used",
+      "price": 49779.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Cherokee 2026 for salein British Columbia",
+      "vin": "3C4PJMB20TT161957",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/0af97a23ab8d.html",
+      "condition": "used",
+      "price": 46904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Compass 2026 for salein British Columbia",
+      "vin": "3C4NJDAN3TT216629",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5f2f0b5e4837.html",
+      "condition": "used",
+      "price": 32404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Gladiator 2026 for salein British Columbia",
+      "vin": "1C6PJTAG2TL154874",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/8cde6a788b54.html",
+      "condition": "used",
+      "price": 45904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia EV9 2026 for salein British Columbia",
+      "vin": "KNDAB5S19T6078943",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/efa2f0b1b497.html",
+      "condition": "used",
+      "price": 57904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mazda CX-90 MHEV 2026 for salein British Columbia",
       "vin": "JM3KKCHD3T1378413",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/d9c4c2cb9da6.html",
@@ -1430,11 +2421,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Toyota Corolla Hybrid 2026 for salein British Columbia",
+      "vin": "JTDBCMFE2T3143903",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/bca595a993e9.html",
+      "condition": "used",
+      "price": 34904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Volkswagen Taos 2026 for salein British Columbia",
       "vin": "3VV2C7B26TM027407",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/d69c9cf78140.html",
       "condition": "used",
       "price": 32904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Corolla Hatchback 2027 for salein British Columbia",
+      "vin": "JTNK4MBE8V3272908",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/37675fe11552.html",
+      "condition": "used",
+      "price": 29404.0,
       "price_currency": "CAD"
     },
     {
@@ -1453,17 +2460,6 @@
       "model": "RAM 1500",
       "condition": "used",
       "price": 11904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2013 Audi TT RS ",
-      "vin": "TRUB3AFK5D1900638",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/21f06fe5d167.html",
-      "year": 2013,
-      "make": "Audi",
-      "model": "TT RS",
-      "condition": "used",
-      "price": 46404.0,
       "price_currency": "CAD"
     },
     {
@@ -1499,17 +2495,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Chevrolet Trax ",
-      "vin": "3GNCJREB1EL173231",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/7e33385d10f6.html",
-      "year": 2014,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "used",
-      "price": 15908.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2014 International TerraStar ",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/0c7b1278fc1b.html",
       "year": 2014,
@@ -1517,17 +2502,6 @@
       "model": "TerraStar",
       "condition": "used",
       "price": 40907.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2014 MINI Paceman ",
-      "vin": "WMWSS7C56EWN71948",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/f58b4f1a682a.html",
-      "year": 2014,
-      "make": "MINI",
-      "model": "Paceman",
-      "condition": "used",
-      "price": 15904.0,
       "price_currency": "CAD"
     },
     {
@@ -1539,17 +2513,6 @@
       "model": "Forester",
       "condition": "used",
       "price": 15504.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Ford Escape SEin British Columbia",
-      "vin": "1FMCU0GX1FUB85547",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/90ccc34c78a3.html",
-      "year": 2015,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 13904.0,
       "price_currency": "CAD"
     },
     {
@@ -1619,17 +2582,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Ford F-150 ",
-      "vin": "1FTEW1EG2GFD05233",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/3c52fda99d55.html",
-      "year": 2016,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 30908.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2016 Hyundai Accent ",
       "vin": "KMHCT5AE2GU292180",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a7bb1a65555c.html",
@@ -1652,17 +2604,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Hyundai Elantra GT ",
-      "vin": "KMHD35LH0GU262154",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/9740434684ec.html",
-      "year": 2016,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "used",
-      "price": 15904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2016 Hyundai Santa Fe Sport ",
       "vin": "5XYZUDLA7GG364461",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/88a4769b6a39.html",
@@ -1671,17 +2612,6 @@
       "model": "Santa Fe",
       "condition": "used",
       "price": 14596.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Jeep Wrangler ",
-      "vin": "1C4BJWEG6GL177157",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/af1b750592c9.html",
-      "year": 2016,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used",
-      "price": 23904.0,
       "price_currency": "CAD"
     },
     {
@@ -1707,17 +2637,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Kia Soul ",
-      "vin": "KNDJX3A55G7842300",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a88ea76a9bdd.html",
-      "year": 2016,
-      "make": "Kia",
-      "model": "Soul",
-      "condition": "used",
-      "price": 12904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2016 MINI Cooper C ",
       "vin": "WMWZC5C5XGWU03796",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/643c44903a9e.html",
@@ -1726,17 +2645,6 @@
       "model": "Cooper",
       "condition": "used",
       "price": 13904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Subaru Outback ",
-      "vin": "4S4BSCNC4G3238350",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/40d833fbd1a2.html",
-      "year": 2016,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "used",
-      "price": 20727.0,
       "price_currency": "CAD"
     },
     {
@@ -1773,39 +2681,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Cadillac Ats ",
-      "vin": "1G6AH1RX9H0210467",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e07bc3f4ae70.html",
-      "year": 2017,
-      "make": "Cadillac",
-      "model": "Ats",
-      "condition": "used",
-      "price": 18908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Chevrolet Cruze ",
-      "vin": "3G1BE5SM9HS550754",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e89d308b392a.html",
-      "year": 2017,
-      "make": "Chevrolet",
-      "model": "Cruze",
-      "condition": "used",
-      "price": 12908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Ford Escape FWD 4dr SE NAVIGATION! PANORAMIC SUNROOF! BLUETOOTH! LEATHER SEATS!in British Columbia",
-      "vin": "1FMCU0GD1HUA17321",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/db99668e92d9.html",
-      "year": 2017,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 14797.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2017 Ford Escape ",
       "vin": "1FMCU0GD1HUA17321",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/0feb80dc3b22.html",
@@ -1814,28 +2689,6 @@
       "model": "Escape",
       "condition": "used",
       "price": 15904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Ford Super Duty F-350 DRW ",
-      "vin": "1FT8W3DT3HEC27124",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/532d585678bc.html",
-      "year": 2017,
-      "make": "Ford",
-      "model": "Super Duty",
-      "condition": "used",
-      "price": 64904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 GMC Canyon ",
-      "vin": "1GTG6CEN4H1295743",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/96a618c94f23.html",
-      "year": 2017,
-      "make": "GMC",
-      "model": "Canyon",
-      "condition": "used",
-      "price": 26904.0,
       "price_currency": "CAD"
     },
     {
@@ -1883,14 +2736,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Kia Sportage ",
-      "vin": "KNDPRCA69H7108418",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/193de2e0e903.html",
+      "name": "2017 Kia Soul EV 5dr Wgnin British Columbia",
+      "vin": "KNDJP3AE2H7020619",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/8caae5e18ee6.html",
       "year": 2017,
       "make": "Kia",
-      "model": "Sportage",
+      "model": "Soul EV",
       "condition": "used",
-      "price": 14908.0,
+      "price": 10904.0,
       "price_currency": "CAD"
     },
     {
@@ -1902,17 +2755,6 @@
       "model": "Mirage",
       "condition": "used",
       "price": 12908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Nissan Qashqai Sin British Columbia",
-      "vin": "JN1BJ1CP9HW001566",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/de2ae7ec3976.html",
-      "year": 2017,
-      "make": "Nissan",
-      "model": "Qashqai",
-      "condition": "used",
-      "price": 18904.0,
       "price_currency": "CAD"
     },
     {
@@ -1935,17 +2777,6 @@
       "model": "1500",
       "condition": "used",
       "price": 17404.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Volkswagen Golf SportWagen ",
-      "vin": "3VW017AU9HM520095",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/0bfc6f27bce4.html",
-      "year": 2017,
-      "make": "Volkswagen",
-      "model": "Golf SportWagen",
-      "condition": "used",
-      "price": 18894.0,
       "price_currency": "CAD"
     },
     {
@@ -2081,6 +2912,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2018 Hyundai Santa Fe Sport 2.4L Luxury AWDin British Columbia",
+      "vin": "5XYZUDLB5JG558390",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/d1a3a5c7ae23.html",
+      "year": 2018,
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "condition": "used",
+      "price": 18904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2018 Hyundai Santa Fe Sport ",
       "vin": "5NMZUDLB0JH090736",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/ebb71d9ea6e2.html",
@@ -2089,28 +2931,6 @@
       "model": "Santa Fe",
       "condition": "used",
       "price": 14908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Hyundai Santa Fe XL ",
-      "vin": "KM8SNDHF4JU290131",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/24ee236845f7.html",
-      "year": 2018,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 15727.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Hyundai Sonata WHAT A BEAUT!! 2.4L GLS SUNROOF! LEATHER INTERIOR! BACKUP CAMERA! HEATED SEATS & STEERING WHEEL!in British Columbia",
-      "vin": "5NPE34AF2JH663534",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/2a0dc279b1ea.html",
-      "year": 2018,
-      "make": "Hyundai",
-      "model": "Sonata",
-      "condition": "used",
-      "price": 16904.0,
       "price_currency": "CAD"
     },
     {
@@ -2147,17 +2967,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Kia Forte ",
-      "vin": "3KPFK4A75JE253329",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/29a4c4303ff6.html",
-      "year": 2018,
-      "make": "Kia",
-      "model": "Forte",
-      "condition": "used",
-      "price": 11904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Kia Sportage ",
       "vin": "KNDPNCAC0J7481953",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/81ff0c5d0216.html",
@@ -2169,25 +2978,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Mitsubishi Eclipse Cross GREAT RIDE! BETTER PRICE!! SE S-AWC (FREE SET OF WINTER TIRES AT PURCHASE PRICE)in British Columbia",
-      "vin": "JA4AT4AA5JZ607383",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/87d709d2d1fe.html",
+      "name": "2018 Mitsubishi Outlander PHEV GT S-AWCin British Columbia",
+      "vin": "JA4J24A58JZ617153",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/bb1cd49e7cd1.html",
       "year": 2018,
       "make": "Mitsubishi",
-      "model": "Eclipse Cross",
+      "model": "Outlander PHEV",
       "condition": "used",
-      "price": 14197.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Mitsubishi Eclipse Cross ",
-      "vin": "JA4AT4AA5JZ607383",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/b3975bd36142.html",
-      "year": 2018,
-      "make": "Mitsubishi",
-      "model": "Eclipse Cross",
-      "condition": "used",
-      "price": 14894.0,
+      "price": 17904.0,
       "price_currency": "CAD"
     },
     {
@@ -2210,17 +3008,6 @@
       "model": "Murano",
       "condition": "used",
       "price": 20904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Nissan Pathfinder ",
-      "vin": "5N1DR2MM1JC667638",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/ce7c556e7b4e.html",
-      "year": 2018,
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "condition": "used",
-      "price": 19904.0,
       "price_currency": "CAD"
     },
     {
@@ -2356,17 +3143,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Ford Escape TAKE ME HOME! REMOTE START! HEATED SEATS! BACKUP CAMERA!in British Columbia",
-      "vin": "1FMCU0GD3KUB39802",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/80bea675263c.html",
-      "year": 2019,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 14797.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Ford Escape ",
       "vin": "1FMCU0GD3KUB39802",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e79bc521d855.html",
@@ -2386,39 +3162,6 @@
       "model": "Fusion Hybrid",
       "condition": "used",
       "price": 17797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 GMC Terrain ",
-      "vin": "3GKALVEX8KL245184",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/fc464c614e0e.html",
-      "year": 2019,
-      "make": "GMC",
-      "model": "Terrain",
-      "condition": "used",
-      "price": 19688.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Genesis G70 3.3T Sport AWDin British Columbia",
-      "vin": "KMTG74LE8KU011172",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/037e245e91d2.html",
-      "year": 2019,
-      "make": "Genesis",
-      "model": "G70",
-      "condition": "used",
-      "price": 22904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Honda Civic Sport CVT Sedan SUNROOF! BACKUP CAMERA! HEATED SEATS!in British Columbia",
-      "vin": "2HGFC2F87KH015458",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/146632872c0e.html",
-      "year": 2019,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "used",
-      "price": 20797.0,
       "price_currency": "CAD"
     },
     {
@@ -2477,39 +3220,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Hyundai Kona Electric Ultimatein British Columbia",
-      "vin": "KM8K33AG3KU044921",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/ae551325a471.html",
-      "year": 2019,
-      "make": "Hyundai",
-      "model": "Kona Electric",
-      "condition": "used",
-      "price": 20904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Hyundai Santa Fe 2.4L Essential AWD w/Safety Pkg/Dk Chrome Accent BACKUP CAMERA! BLUETOOTH!in British Columbia",
-      "vin": "5NMS2CAD3KH064008",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/3955424a1fcd.html",
-      "year": 2019,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 17304.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Hyundai Santa Fe ",
-      "vin": "5NMS2CAD3KH064008",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5dd6abb37d6a.html",
-      "year": 2019,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 17304.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Hyundai Tucson Ultimate AWDin British Columbia",
       "vin": "KM8J3CAL7KU873922",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/02c2982df636.html",
@@ -2565,17 +3275,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Kia Forte ",
-      "vin": "3KPF54AD4KE116851",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/197a10a26457.html",
-      "year": 2019,
-      "make": "Kia",
-      "model": "Forte",
-      "condition": "used",
-      "price": 13904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Kia Sorento ",
       "vin": "5XYPHDA52KG485019",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/152a0ba5821a.html",
@@ -2584,17 +3283,6 @@
       "model": "Sorento",
       "condition": "used",
       "price": 15908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Mercedes-Benz GLA SWEET RIDE!! 250 4MATIC SUV NAVIGATION! LEATHER INTERIOR! BLUETOOTH!in British Columbia",
-      "vin": "WDCTG4GB1KU005222",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/c597bd53641d.html",
-      "year": 2019,
-      "make": "Mercedes-Benz",
-      "model": "GLA",
-      "condition": "used",
-      "price": 20797.0,
       "price_currency": "CAD"
     },
     {
@@ -2653,17 +3341,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 RAM 2500 ",
-      "vin": "3C6TR5EJ5KG565304",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/31a325ba0912.html",
-      "year": 2019,
-      "make": "RAM",
-      "model": "2500",
-      "condition": "used",
-      "price": 40904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Subaru Ascent Touring 8-Passenger PANORAMIC SUNROOF! BACKUP CAMERA! BLUETOOTH! BACKUP CAMERA!in British Columbia",
       "vin": "4S4WMADD6K3403155",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/b03c761878e3.html",
@@ -2697,17 +3374,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Toyota Highlander ",
-      "vin": "5TDDZRFH6KS712733",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/eea18af77632.html",
-      "year": 2019,
-      "make": "Toyota",
-      "model": "Highlander",
-      "condition": "used",
-      "price": 31904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Volkswagen Atlas ",
       "vin": "1V2TR2CA9KC513542",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5e1544122814.html",
@@ -2719,17 +3385,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Volkswagen Jetta Comfortline Auto BACKUP CAMERA! HEATED SEATS! BLUETOOTH!in British Columbia",
-      "vin": "3VWC57BU2KM063315",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a74f734260a1.html",
-      "year": 2019,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "used",
-      "price": 17904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Volkswagen Jetta ",
       "vin": "3VWC57BU2KM063315",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/31d76c3e4f52.html",
@@ -2738,17 +3393,6 @@
       "model": "Jetta",
       "condition": "used",
       "price": 22631.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Volkswagen Tiguan ",
-      "vin": "3VV4B7AX1KM048740",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/9f4a0e72561a.html",
-      "year": 2019,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 25704.0,
       "price_currency": "CAD"
     },
     {
@@ -2785,28 +3429,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Ford F-150 ",
-      "vin": "1FTEW1EP6LFC76393",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/2ca36f4844f7.html",
-      "year": 2020,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 33797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Hyundai IONIQ Electric ",
-      "vin": "KMHC05LJ9LU062343",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/80c55eca9ff9.html",
-      "year": 2020,
-      "make": "Hyundai",
-      "model": "IONIQ Electric",
-      "condition": "used",
-      "price": 16904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Hyundai Kona 2.0L Essential AWD BACKUP CAMERA! HEATED SEATS! BLUETOOTH!in British Columbia",
       "vin": "KM8K1CAA9LU485102",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5ab51b66f9bc.html",
@@ -2818,6 +3440,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 Hyundai Kona 2.0L Preferred AWDin British Columbia",
+      "vin": "KM8K2CAA5LU491847",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/c2e113bcd414.html",
+      "year": 2020,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "used",
+      "price": 19904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020 Hyundai Kona ",
       "vin": "KM8K6CAA0LU433066",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/228772110261.html",
@@ -2826,6 +3459,17 @@
       "model": "Kona",
       "condition": "used",
       "price": 17904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Hyundai Kona Electric Ultimatein British Columbia",
+      "vin": "KM8K33AG0LU062617",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/b5276ff3bec1.html",
+      "year": 2020,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "used",
+      "price": 19904.0,
       "price_currency": "CAD"
     },
     {
@@ -2884,28 +3528,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Kia Niro EV ",
-      "vin": "KNDCE3LG5L5053146",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/9443a0755bee.html",
-      "year": 2020,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "used",
-      "price": 23904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Kia Sorento ",
-      "vin": "5XYPKDA50LG684511",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/f85f9bd8b76e.html",
-      "year": 2020,
-      "make": "Kia",
-      "model": "Sorento",
-      "condition": "used",
-      "price": 22908.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Kia Sportage ",
       "vin": "KNDPNCAC7L7774025",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e59844f07882.html",
@@ -2939,12 +3561,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Nissan Kicks ",
-      "vin": "3N1CP5BV6L477363",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/6a4b7c40a3bc.html",
+      "name": "2020 Nissan Rogue AWD SV PANORAMIC SUNROOF! BACKUP CAMERA! HEATED FRONT SEATS!in British Columbia",
+      "vin": "5N1AT2MVXLC783078",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/3ce5e50e23c8.html",
       "year": 2020,
       "make": "Nissan",
-      "model": "Kicks",
+      "model": "Rogue",
       "condition": "used",
       "price": 18904.0,
       "price_currency": "CAD"
@@ -2991,28 +3613,6 @@
       "model": "2500",
       "condition": "used",
       "price": 50904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Tesla Model 3 ",
-      "vin": "5YJ3E1EA3LF738807",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/f9a80049783f.html",
-      "year": 2020,
-      "make": "Tesla",
-      "model": "Model 3",
-      "condition": "used",
-      "price": 29864.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Chevrolet Camaro ",
-      "vin": "1G1FB1RX3M0115376",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/21a5912d9c29.html",
-      "year": 2021,
-      "make": "Chevrolet",
-      "model": "Camaro",
-      "condition": "used",
-      "price": 26904.0,
       "price_currency": "CAD"
     },
     {
@@ -3123,17 +3723,6 @@
       "model": "Terrain",
       "condition": "used",
       "price": 24904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 GMC Yukon ",
-      "vin": "1GKS2AKD4MR438793",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e50d37277da5.html",
-      "year": 2021,
-      "make": "GMC",
-      "model": "Yukon",
-      "condition": "used",
-      "price": 50904.0,
       "price_currency": "CAD"
     },
     {
@@ -3313,39 +3902,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Nissan Rogue ",
-      "vin": "5N1AT3BB7MC762365",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/bf0e0bd0cb01.html",
-      "year": 2021,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 19797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 RAM 3500 ",
-      "vin": "3C63R3EL5MG691168",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a0725279a587.html",
-      "year": 2021,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "used",
-      "price": 70904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Subaru Crosstrek ",
-      "vin": "JF2GTAPC6M8652304",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/43eb9203df58.html",
-      "year": 2021,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "used",
-      "price": 29827.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Subaru Forester ",
       "vin": "JF2SKEMCXMH545118",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/f453593e333f.html",
@@ -3354,17 +3910,6 @@
       "model": "Forester",
       "condition": "used",
       "price": 33527.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Tesla Model 3 ",
-      "vin": "5YJ3E1EA4MF030759",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/2eda247f6695.html",
-      "year": 2021,
-      "make": "Tesla",
-      "model": "Model 3",
-      "condition": "used",
-      "price": 34813.0,
       "price_currency": "CAD"
     },
     {
@@ -3412,17 +3957,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Chevrolet Spark ",
-      "vin": "KL8CD6SA2NC024244",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/bab703516f4e.html",
-      "year": 2022,
-      "make": "Chevrolet",
-      "model": "Spark",
-      "condition": "used",
-      "price": 19904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Chevrolet Trax LS FWD BLUETOOTH! BACKUP CAMERA!in British Columbia",
       "vin": "KL7CJKSM8NB544227",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/c85d1896ce54.html",
@@ -3445,17 +3979,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Chrysler Pacifica ",
-      "vin": "2C4RC3BG5NR119914",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/e4ebe3571df2.html",
-      "year": 2022,
-      "make": "Chrysler",
-      "model": "Pacifica",
-      "condition": "used",
-      "price": 31894.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Dodge Challenger ",
       "vin": "2C3CDZFJ0NH117686",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/36915561c40e.html",
@@ -3475,6 +3998,17 @@
       "model": "Escape",
       "condition": "used",
       "price": 23708.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Ford Escape Plug-in Hybrid SE FWDin British Columbia",
+      "vin": "1FMCU0EZXNUA51249",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/881aab76bcc8.html",
+      "year": 2022,
+      "make": "Ford",
+      "model": "Escape Plug-In Hybrid",
+      "condition": "used",
+      "price": 24797.0,
       "price_currency": "CAD"
     },
     {
@@ -3508,17 +4042,6 @@
       "model": "Explorer",
       "condition": "used",
       "price": 38904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Ford Super Duty F-350 SRW ",
-      "vin": "1FT8W3BT5NEE54300",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/d89ddf36cca0.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "Super Duty",
-      "condition": "used",
-      "price": 62904.0,
       "price_currency": "CAD"
     },
     {
@@ -3599,6 +4122,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Hyundai Tucson Essential FWDin British Columbia",
+      "vin": "KM8JB3AE4NU153437",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/08eeceab5aac.html",
+      "year": 2022,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 20904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Hyundai Tucson ",
       "vin": "KM8JBCAE9NU035268",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/58dd19cee4e0.html",
@@ -3665,28 +4199,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Kia Soul ",
-      "vin": "KNDJ33AU3N7806931",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/60af7090253a.html",
-      "year": 2022,
-      "make": "Kia",
-      "model": "Soul",
-      "condition": "used",
-      "price": 18704.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Kia Sportage ",
-      "vin": "KNDPNCAC8N7986936",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/376d759a5999.html",
-      "year": 2022,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 23908.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Lincoln Corsair ",
       "vin": "5LMCJ2DH7NUL11570",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/4c8e47a8709c.html",
@@ -3706,6 +4218,17 @@
       "model": "Outlander",
       "condition": "used",
       "price": 28904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Nissan Kicks SV FWDin British Columbia",
+      "vin": "3N1CP5CV1NL504972",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a45b68c95312.html",
+      "year": 2022,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 18904.0,
       "price_currency": "CAD"
     },
     {
@@ -3797,6 +4320,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Kia Seltos EX FWD BACKUP CAMERA!in British Columbia",
+      "vin": "KNDEU2AA7P7426265",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/618e8f31ccd3.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "used",
+      "price": 23904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Kia Seltos ",
       "vin": "KNDEU2AA7P7426265",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/80ff21e26a20.html",
@@ -3808,17 +4342,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 MINI Countryman ",
-      "vin": "WMZ23BS02P3R39944",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/161fc129dfbd.html",
-      "year": 2023,
-      "make": "MINI",
-      "model": "Countryman",
-      "condition": "used",
-      "price": 30904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Nissan Qashqai ",
       "vin": "JN1BJ1BWXPW105779",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/3e90129500d1.html",
@@ -3827,17 +4350,6 @@
       "model": "Qashqai",
       "condition": "used",
       "price": 24904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Volkswagen Atlas ",
-      "vin": "1V2FR2CAXPC544240",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/fe70266a4f81.html",
-      "year": 2023,
-      "make": "Volkswagen",
-      "model": "Atlas",
-      "condition": "used",
-      "price": 40904.0,
       "price_currency": "CAD"
     },
     {
@@ -3893,28 +4405,6 @@
       "model": "Venue",
       "condition": "used",
       "price": 22904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Kia K5 ",
-      "vin": "5XXG24J22RG253025",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5da8b80f0307.html",
-      "year": 2024,
-      "make": "Kia",
-      "model": "K5",
-      "condition": "used",
-      "price": 24904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mitsubishi Eclipse Cross ",
-      "vin": "JA4ATVAA5RZ610933",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/92a606b9817d.html",
-      "year": 2024,
-      "make": "Mitsubishi",
-      "model": "Eclipse Cross",
-      "condition": "used",
-      "price": 29904.0,
       "price_currency": "CAD"
     },
     {
@@ -3995,193 +4485,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Buick Envista ",
-      "vin": "KL47LAE24SB209071",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/8c14eef2beb5.html",
-      "year": 2025,
-      "make": "Buick",
-      "model": "Envista",
-      "condition": "used",
-      "price": 26904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chevrolet Colorado ",
-      "vin": "1GCPTFEK3S1109908",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a7844bd779aa.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "used",
-      "price": 57904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chevrolet Trax ",
-      "vin": "KL77LFE24SC064642",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/b162348032ee.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "used",
-      "price": 24904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford Escape ",
-      "vin": "1FMCU9GN4SUA90851",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a4a21d8acb9c.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 30904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford F-150 ",
-      "vin": "1FTFW3L86SKE51291",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/4b62363a22de.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 50906.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford Mustang ",
-      "vin": "1FA6P8TH5S5108499",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/5c92fe1ee707.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "Mustang",
-      "condition": "used",
-      "price": 42904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Genesis GV70 ",
-      "vin": "KMUMADTBXSU180972",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/7b33501f8544.html",
-      "year": 2025,
-      "make": "Genesis",
-      "model": "GV70",
-      "condition": "used",
-      "price": 54709.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Genesis GV80 ",
-      "vin": "KMUHCESC0SU218818",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/0dc299c3b9a9.html",
-      "year": 2025,
-      "make": "Genesis",
-      "model": "GV80",
-      "condition": "used",
-      "price": 75904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Honda CR-V Hybrid ",
-      "vin": "2HKRS6H71SH207024",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/c4ebe45b25fb.html",
-      "year": 2025,
-      "make": "Honda",
-      "model": "CR-V Hybrid",
-      "condition": "used",
-      "price": 42904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Honda Pilot ",
-      "vin": "5FNYG1H98SB504243",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/cc9b36b197c1.html",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Pilot",
-      "condition": "used",
-      "price": 59904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Accent ",
-      "vin": "KMHLM4DG3SU024719",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/9fe187f7b0bc.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Accent",
-      "condition": "used",
-      "price": 25404.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Elantra ",
-      "vin": "KMHLM4DG5SU930239",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/22a7b06af300.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "used",
-      "price": 22904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Kona ",
-      "vin": "KM8HCCAB6SU289257",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/78a8a407e24e.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "used",
-      "price": 29904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Palisade ",
-      "vin": "KM8R3DGE3SU813363",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/643993f4450d.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Palisade",
-      "condition": "used",
-      "price": 47904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Santa Cruz ",
-      "vin": "5NTJCDDF3SH137684",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/d3b65812c549.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Santa Cruz",
-      "condition": "used",
-      "price": 38904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Santa Fe ",
-      "vin": "5NMP3DGL1SH133818",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/40561cd728cc.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 42904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Tucson ",
-      "vin": "3KMJCCDE1SE025256",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/1f849545a3fb.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "used",
-      "price": 32904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Hyundai Tucson Hybrid ",
       "vin": "KM8JCDD11SU320571",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/34d779f83ecd.html",
@@ -4190,6 +4493,17 @@
       "model": "Tucson Hybrid",
       "condition": "used",
       "price": 42904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Hyundai Venue Preferred IVT HEATED SEATS! BACKUP CAMERA! BLUETOOTH!in British Columbia",
+      "vin": "KMHRC8A37SU360685",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/7a176a9ddd4c.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "used",
+      "price": 23904.0,
       "price_currency": "CAD"
     },
     {
@@ -4212,6 +4526,17 @@
       "model": "Venue",
       "condition": "used",
       "price": 21797.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Hyundai Venue Essential IVT BACKUP CAMERA! HEATED SEATS! BLUETOOTH!in British Columbia",
+      "vin": "KMHRB8A37SU399196",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/7bdbfeb56912.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "used",
+      "price": 22904.0,
       "price_currency": "CAD"
     },
     {
@@ -4245,17 +4570,6 @@
       "model": "Wrangler",
       "condition": "used",
       "price": 54904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Kia K4 ",
-      "vin": "3KPFU4DE2SE149225",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/a0a5af4f9fd6.html",
-      "year": 2025,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "used",
-      "price": 23656.0,
       "price_currency": "CAD"
     },
     {
@@ -4311,28 +4625,6 @@
       "model": "CX-70 MHEV",
       "condition": "used",
       "price": 36904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-90 PHEV ",
-      "vin": "JM3KKDHA2S1215505",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/45fb902fd3e3.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-90 PHEV",
-      "condition": "used",
-      "price": 47904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Frontier ",
-      "vin": "1N6ED1FK8SN612202",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/473c0ebb8970.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Frontier",
-      "condition": "used",
-      "price": 52904.0,
       "price_currency": "CAD"
     },
     {
@@ -4512,17 +4804,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Genesis GV80 ",
-      "vin": "KMUHBESB6TU308762",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/21e1888cf89b.html",
-      "year": 2026,
-      "make": "Genesis",
-      "model": "GV80",
-      "condition": "used",
-      "price": 77409.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Elantra ",
       "vin": "KMHLM4DG4TU138116",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/6484a3283b72.html",
@@ -4553,17 +4834,6 @@
       "model": "Palisade Hybrid",
       "condition": "used",
       "price": 64904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Santa Fe Hybrid ",
-      "vin": "KM8P2DG17TU178141",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/used/000a911456f4.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "used",
-      "price": 44397.0,
       "price_currency": "CAD"
     },
     {

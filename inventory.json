@@ -1,7 +1,7 @@
 {
   "dealership": "Victoria Hyundai",
-  "generated_at": "2026-11-18T22:31:56",
-  "vehicle_count": 506,
+  "generated_at": "2026-12-10T17:52:28",
+  "vehicle_count": 505,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -4633,17 +4633,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Hyundai Elantra Luxuryin British Columbia",
-      "vin": "KMHLN4DG4TU219226",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/new/2cf55004470f.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 31449.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Hyundai Elantra Preferredin British Columbia",
       "vin": "KMHLM4DG5TU255560",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/new/80198631b2eb.html",
@@ -4754,17 +4743,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Hyundai Elantra Preferredin British Columbia",
-      "vin": "KMHLM4DG2TU235962",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/new/c146db1dd431.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 29449.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Hyundai Elantra Hybrid Luxuryin British Columbia",
       "vin": "KMHLN4DJ9TU189586",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/new/d8824b201b3f.html",
@@ -4784,39 +4762,6 @@
       "model": "Kona",
       "condition": "new",
       "price": 33599.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Hyundai Kona Essentialin British Columbia",
-      "vin": "KM8HACABXTU467128",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/new/1c4ab02be03f.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 31099.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Hyundai Kona Preferredin British Columbia",
-      "vin": "KM8HBCAB7TU496812",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/new/4ecf6fe953ee.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 34099.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Hyundai Kona Essentialin British Columbia",
-      "vin": "KM8HACAB1TU476591",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/new/0d20b6e44057.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 31599.0,
       "price_currency": "CAD"
     },
     {
@@ -5007,17 +4952,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2027 Hyundai Venue Preferredin British Columbia",
-      "vin": "KMHRC8A37VU506829",
-      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/new/3da5bfdd5013.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "new",
-      "price": 28999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2027 Hyundai Venue Essentialin British Columbia",
       "vin": "KMHRB8A39VU506561",
       "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/new/ede9f1e41a23.html",
@@ -5026,6 +4960,61 @@
       "model": "Venue",
       "condition": "new",
       "price": 25499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Hyundai Venue Preferredin British Columbia",
+      "vin": "KMHRC8A32VU506897",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/new/b0a56ef08e71.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "new",
+      "price": 28999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Hyundai Venue Preferredin British Columbia",
+      "vin": "KMHRC8A37VU513327",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/new/2df6a4367cc7.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "new",
+      "price": 27399.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Hyundai Venue Preferredin British Columbia",
+      "vin": "KMHRC8A38VU513420",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/new/1122971ed1d3.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "new",
+      "price": 27749.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Hyundai Venue Essentialin British Columbia",
+      "vin": "KMHRB8A35VU512907",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/new/6b70584f5130.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "new",
+      "price": 26299.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Hyundai Venue Essentialin British Columbia",
+      "vin": "KMHRB8A33VU512436",
+      "url": "https://willyml1979-dotcom.github.io/victoria-hyundai-mirror/new/7f1622183821.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "new",
+      "price": 26099.0,
       "price_currency": "CAD"
     }
   ]
